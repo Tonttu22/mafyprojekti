@@ -5,11 +5,10 @@ import folium
 import numpy as np
 import pandas as pd
 
-url = "https://raw.githubusercontent.com/Tonttu22/mafyprojekti/main/matfysprojekti/data/LinearAcc.csv"
-url2 = "https://raw.githubusercontent.com/Tonttu22/mafyprojekti/main/matfysprojekti/data/Location.csv"
 
-df = pd.read_csv(url)
-df2 = pd.read_csv(url2)
+
+df = pd.read_csv("https://raw.githubusercontent.com/Tonttu22/mafyprojekti/main/matfysprojekti/data/LinearAcc.csv")
+df2 = pd.read_csv("https://raw.githubusercontent.com/Tonttu22/mafyprojekti/main/matfysprojekti/data/Location.csv")
 
 df['Aika (s)'] = df['Time (s)'] - df['Time (s)'].min()
 
