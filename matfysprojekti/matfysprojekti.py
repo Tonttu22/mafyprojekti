@@ -5,7 +5,7 @@ import folium
 import numpy as np
 import pandas as pd
 
-url = "https://raw.githubusercontent.com/Tonttu22/mafyprojekti/main/matfysprojekti/data/Linear Acceleration.csv"
+url = "https://raw.githubusercontent.com/Tonttu22/mafyprojekti/main/matfysprojekti/data/Linear%20Acceleration.csv"
 url2 = "https://raw.githubusercontent.com/Tonttu22/mafyprojekti/main/matfysprojekti/data/Location.csv"
 
 df = pd.read_csv(url)
