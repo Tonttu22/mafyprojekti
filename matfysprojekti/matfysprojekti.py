@@ -5,8 +5,12 @@ import folium
 import numpy as np
 import pandas as pd
 
-df = pd.read_csv("data/Linear Acceleration.csv")
-df2 = pd.read_csv("data/Location.csv")
+url = "https://raw.githubusercontent.com/Tonttu22/mafyprojekti/mafyprojekti/data/Linear Acceleration.csv"
+url2 = "https://raw.githubusercontent.com/Tonttu22/mafyprojekti/mafyprojekti/data/Location.csv"
+
+df = pd.read_csv(url)
+df2 = pd.read_csv(url2)
+
 df['Aika (s)'] = df['Time (s)'] - df['Time (s)'].min()
 
 def butter_lowpass_filter(data, cutoff, fs, nyq, order):
